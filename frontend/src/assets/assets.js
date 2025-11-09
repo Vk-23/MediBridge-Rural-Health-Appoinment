@@ -5,6 +5,9 @@ import profile_pic from './profile_pic.png'
 import contact_image from './contact_image.png'
 import about_image from './about_image.png'
 import logo from './logo.svg'
+import healthcare from "./healthcare.png"
+import hero from "./hero.png"
+import hospital from "./hospital.png"
 import dropdown_icon from './dropdown_icon.svg'
 import menu_icon from './menu_icon.svg'
 import cross_icon from './cross_icon.png'
@@ -30,12 +33,14 @@ import doc12 from './doc12.png'
 import doc13 from './doc13.png'
 import doc14 from './doc14.png'
 import doc15 from './doc15.png'
-import Dermatologist from './Dermatologist.svg'
-import Gastroenterologist from './Gastroenterologist.svg'
-import General_physician from './General_physician.svg'
-import Gynecologist from './Gynecologist.svg'
-import Neurologist from './Neurologist.svg'
-import Pediatricians from './Pediatricians.svg'
+import Dermatologist from './Dermatologist.png'
+import Gastroenterologist from './Gastroenterologist.png'
+import General_physician from './General_physician.png'
+import Gynecologist from './Gynecologist.png'
+import Neurologist from './Neurologist.png'
+import Pediatricians from './Pediatricians.png'
+import nurseassistant from "./nurseassistant.gif";
+import AIassitant from "./AIassitant.png";
 
 
 export const assets = {
@@ -55,7 +60,12 @@ export const assets = {
     dropdown_icon,
     upload_icon,
     stripe_logo,
-    razorpay_logo
+    razorpay_logo,
+    healthcare,
+    hero,
+    hospital,
+    nurseassistant,
+    AIassitant
 }
 
 export const specialityData = [
