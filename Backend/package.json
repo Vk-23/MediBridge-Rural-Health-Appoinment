@@ -1,6 +1,7 @@
 {
   "name": "backend",
   "version": "1.0.0",
+<<<<<<< HEAD
   "main": "server.js",
   "type": "module",
   "scripts": {
@@ -23,5 +24,29 @@
     "razorpay": "^2.9.4",
     "stripe": "^16.5.0",
     "validator": "^13.12.0"
+=======
+  "description": "",
+  "license": "ISC",
+  "author": "",
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "bcrypt": "^6.0.0",
+    "cloudinary": "^2.8.0",
+    "cors": "^2.8.5",
+    "dotenv": "^17.2.3",
+    "express": "^5.1.0",
+    "jsonwebtoken": "^9.0.2",
+    "mongoose": "^8.19.3",
+    "multer": "^2.0.2",
+    "nodemon": "^3.1.10",
+    "razorpay": "^2.9.6",
+    "stripe": "^19.3.0",
+    "validator": "^13.15.20"
+>>>>>>> 62a9b00f7083e216acb789e8418dce4516cd29e3
   }
 }

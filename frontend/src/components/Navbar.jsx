@@ -18,6 +18,7 @@ const Navbar = () => {
 
   return (
     <div className='flex items-center justify-between text-sm py-4 mb-5 border-b border-b-[#ADADAD]'>
+<<<<<<< HEAD
       <div className='flex flex-row items-center gap-2 ' >
           <img onClick={() => navigate('/')} className='cursor-pointer w-[44px] h-[44px]' src={assets.healthcare} alt="" />
           <p className="text-3xl font-semibold text-[#1B5E3A]">MediBridge-RHA</p>
@@ -43,6 +44,33 @@ const Navbar = () => {
       </ul>
 
       <div className='flex items-center gap-4 '>
+=======
+      <div className='flex flex-row items-center gap-2'>
+        <img onClick={() => navigate('/')} className='cursor-pointer w-[44px] h-[44px]' src={assets.healthcare} alt="" />
+        <p className="text-3xl font-semibold text-[#1B5E3A]">Arogya</p>
+      </div>
+
+      <ul className='md:flex items-start gap-5 font-medium hidden'>
+        <NavLink to='/'>
+          <li className='py-1'>HOME</li>
+          <hr className='border-none outline-none h-0.5 bg-[#5F6FFF] w-3/5 m-auto hidden' />
+        </NavLink>
+        <NavLink to='/doctors'>
+          <li className='py-1'>ALL DOCTORS</li>
+          <hr className='border-none outline-none h-0.5 bg-[#5F6FFF] w-3/5 m-auto hidden' />
+        </NavLink>
+        <NavLink to='/about'>
+          <li className='py-1'>ABOUT</li>
+          <hr className='border-none outline-none h-0.5 bg-[#5F6FFF] w-3/5 m-auto hidden' />
+        </NavLink>
+        <NavLink to='/contact'>
+          <li className='py-1'>CONTACT</li>
+          <hr className='border-none outline-none h-0.5 bg-[#5F6FFF] w-3/5 m-auto hidden' />
+        </NavLink>
+      </ul>
+
+      <div className='flex items-center gap-4'>
+>>>>>>> 62a9b00f7083e216acb789e8418dce4516cd29e3
         {
           token && userData
             ? <div className='flex items-center gap-2 cursor-pointer group relative'>
@@ -57,24 +85,43 @@ const Navbar = () => {
                 </div>
               </div>
             </div>
+<<<<<<< HEAD
             : <button onClick={() => navigate('/login')} className='bg-[#2E7D5C] text-white px-8 py-3 rounded-full font-light hidden md:block'>Create account</button>
+=======
+            : <button onClick={() => navigate('/login')} className='bg-[#5F6FFF] text-white px-8 py-3 rounded-full font-light hidden md:block'>
+                Create account
+              </button>
+>>>>>>> 62a9b00f7083e216acb789e8418dce4516cd29e3
         }
         <img onClick={() => setShowMenu(true)} className='w-6 md:hidden' src={assets.menu_icon} alt="" />
 
         {/* ---- Mobile Menu ---- */}
         <div className={`md:hidden ${showMenu ? 'fixed w-full' : 'h-0 w-0'} right-0 top-0 bottom-0 z-20 overflow-hidden bg-white transition-all`}>
           <div className='flex items-center justify-between px-5 py-6'>
+<<<<<<< HEAD
               <div className='flex flex-row items-center gap-2 ' >
               <img onClick={() => navigate('/')} className='cursor-pointer w-[44px] h-[44px]' src={assets.healthcare} alt="" />
               <p className="text-3xl font-semibold text-[#1B5E3A]">MediBridge-RHA</p>
           </div>
+=======
+            <div className='flex flex-row items-center gap-2'>
+              <img onClick={() => navigate('/')} className='cursor-pointer w-[44px] h-[44px]' src={assets.healthcare} alt="" />
+              <p className="text-3xl font-semibold text-[#1B5E3A]">Arogya</p>
+            </div>
+>>>>>>> 62a9b00f7083e216acb789e8418dce4516cd29e3
             <img onClick={() => setShowMenu(false)} src={assets.cross_icon} className='w-7' alt="" />
           </div>
           <ul className='flex flex-col items-center gap-2 mt-5 px-5 text-lg font-medium'>
             <NavLink onClick={() => setShowMenu(false)} to='/'><p className='px-4 py-2 rounded full inline-block'>HOME</p></NavLink>
+<<<<<<< HEAD
             <NavLink onClick={() => setShowMenu(false)} to='/doctors' ><p className='px-4 py-2 rounded full inline-block'>ALL DOCTORS</p></NavLink>
             <NavLink onClick={() => setShowMenu(false)} to='/about' ><p className='px-4 py-2 rounded full inline-block'>ABOUT</p></NavLink>
             <NavLink onClick={() => setShowMenu(false)} to='/contact' ><p className='px-4 py-2 rounded full inline-block'>CONTACT</p></NavLink>
+=======
+            <NavLink onClick={() => setShowMenu(false)} to='/doctors'><p className='px-4 py-2 rounded full inline-block'>ALL DOCTORS</p></NavLink>
+            <NavLink onClick={() => setShowMenu(false)} to='/about'><p className='px-4 py-2 rounded full inline-block'>ABOUT</p></NavLink>
+            <NavLink onClick={() => setShowMenu(false)} to='/contact'><p className='px-4 py-2 rounded full inline-block'>CONTACT</p></NavLink>
+>>>>>>> 62a9b00f7083e216acb789e8418dce4516cd29e3
           </ul>
         </div>
       </div>
@@ -82,4 +129,8 @@ const Navbar = () => {
   )
 }
 
+<<<<<<< HEAD
 export default Navbar
+=======
+export default Navbar
+>>>>>>> 62a9b00f7083e216acb789e8418dce4516cd29e3

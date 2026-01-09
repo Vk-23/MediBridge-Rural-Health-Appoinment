@@ -55,7 +55,11 @@ const Login = () => {
           <p>Password</p>
           <input onChange={(e) => setPassword(e.target.value)} value={password} className='border border-[#DADADA] rounded w-full p-2 mt-1' type="password" required />
         </div>
+<<<<<<< HEAD
         <button className='bg-[#2E7D5C] text-white w-full py-2 rounded-md text-base'>Login</button>
+=======
+        <button className='bg-primary text-black w-full py-2 rounded-md text-base'>Login</button>
+>>>>>>> 62a9b00f7083e216acb789e8418dce4516cd29e3
         {
           state === 'Admin'
             ? <p>Doctor Login? <span onClick={() => setState('Doctor')} className='text-primary underline cursor-pointer'>Click here</span></p>

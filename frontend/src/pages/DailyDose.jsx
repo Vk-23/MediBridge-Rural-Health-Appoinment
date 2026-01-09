@@ -37,4 +37,8 @@ const DailyDose = () => {
     );
 };
 
+<<<<<<< HEAD
 export default DailyDose;
+=======
+export default DailyDose;
+>>>>>>> 62a9b00f7083e216acb789e8418dce4516cd29e3

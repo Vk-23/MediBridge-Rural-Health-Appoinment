@@ -1,3 +1,7 @@
+<<<<<<< HEAD
+=======
+
+>>>>>>> 62a9b00f7083e216acb789e8418dce4516cd29e3
 import React from 'react'
 import ReactDOM from 'react-dom/client'
 import App from './App.jsx'

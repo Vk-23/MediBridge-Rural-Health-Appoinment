@@ -50,7 +50,11 @@ const DoctorProfile = () => {
         <div>
             <div className='flex flex-col gap-4 m-5'>
                 <div>
+<<<<<<< HEAD
                     <img className='bg-[#2E7D5C]/80 w-full sm:max-w-64 rounded-lg' src={profileData.image} alt="" />
+=======
+                    <img className='bg-[#5F6FFF] w-full sm:max-w-64 rounded-lg' src={profileData.image} alt="" />
+>>>>>>> 62a9b00f7083e216acb789e8418dce4516cd29e3
                 </div>
 
                 <div className='flex-1 border border-stone-100 rounded-lg p-8 py-7 bg-white'>
@@ -95,8 +99,13 @@ const DoctorProfile = () => {
 
                     {
                         isEdit
+<<<<<<< HEAD
                             ? <button onClick={updateProfile} className='px-4 py-1 border border-primary text-sm rounded-full mt-5 hover:bg-[#2E7D5C] hover:text-white transition-all'>Save</button>
                             : <button onClick={() => setIsEdit(prev => !prev)} className='px-4 py-1 border border-primary text-sm rounded-full mt-5 hover:bg-[#2E7D5C] hover:text-white transition-all'>Edit</button>
+=======
+                            ? <button onClick={updateProfile} className='px-4 py-1 border border-primary text-sm rounded-full mt-5 hover:bg-primary hover:text-white transition-all'>Save</button>
+                            : <button onClick={() => setIsEdit(prev => !prev)} className='px-4 py-1 border border-primary text-sm rounded-full mt-5 hover:bg-primary hover:text-white transition-all'>Edit</button>
+>>>>>>> 62a9b00f7083e216acb789e8418dce4516cd29e3
                     }
 
                 </div>
@@ -105,4 +114,8 @@ const DoctorProfile = () => {
     )
 }
 
+<<<<<<< HEAD
 export default DoctorProfile
+=======
+export default DoctorProfile
+>>>>>>> 62a9b00f7083e216acb789e8418dce4516cd29e3

@@ -11,7 +11,10 @@ import tick_icon from './tick_icon.svg'
 import appointments_icon from './appointments_icon.svg'
 import earning_icon from './earning_icon.svg'
 import patients_icon from './patients_icon.svg'
+<<<<<<< HEAD
 import healthcare from "./healthcare.png"
+=======
+>>>>>>> 62a9b00f7083e216acb789e8418dce4516cd29e3
 
 export const assets = {
     add_icon,
@@ -26,6 +29,10 @@ export const assets = {
     list_icon,
     tick_icon,
     appointments_icon,
+<<<<<<< HEAD
     earning_icon,
     healthcare
+=======
+    earning_icon
+>>>>>>> 62a9b00f7083e216acb789e8418dce4516cd29e3
 }

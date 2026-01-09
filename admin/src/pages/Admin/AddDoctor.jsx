@@ -26,6 +26,7 @@ const AddDoctor = () => {
         event.preventDefault()
 
         try {
+<<<<<<< HEAD
 
             if (!docImg) {
                 return toast.error('Image Not Selected')
@@ -33,6 +34,11 @@ const AddDoctor = () => {
 
             const formData = new FormData();
 
+=======
+            if (!docImg) return toast.error('Image Not Selected')
+
+            const formData = new FormData()
+>>>>>>> 62a9b00f7083e216acb789e8418dce4516cd29e3
             formData.append('image', docImg)
             formData.append('name', name)
             formData.append('email', email)
@@ -49,7 +55,16 @@ const AddDoctor = () => {
                 console.log(`${key}: ${value}`);
             });
 
+<<<<<<< HEAD
             const { data } = await axios.post(backendUrl + '/api/admin/add-doctor', formData, { headers: { aToken } })
+=======
+            const { data } = await axios.post(
+                backendUrl + '/api/admin/add-doctor',
+                formData,
+                { headers: { aToken } }
+            )
+
+>>>>>>> 62a9b00f7083e216acb789e8418dce4516cd29e3
             if (data.success) {
                 toast.success(data.message)
                 setDocImg(false)
@@ -69,7 +84,10 @@ const AddDoctor = () => {
             toast.error(error.message)
             console.log(error)
         }
+<<<<<<< HEAD
 
+=======
+>>>>>>> 62a9b00f7083e216acb789e8418dce4516cd29e3
     }
 
     return (
@@ -82,14 +100,21 @@ const AddDoctor = () => {
                     <label htmlFor="doc-img">
                         <img className='w-16 bg-gray-100 rounded-full cursor-pointer' src={docImg ? URL.createObjectURL(docImg) : assets.upload_area} alt="" />
                     </label>
+<<<<<<< HEAD
                     <input onChange={(e) => setDocImg(e.target.files[0])} type="file" name="" id="doc-img" hidden />
+=======
+                    <input onChange={(e) => setDocImg(e.target.files[0])} type="file" id="doc-img" hidden />
+>>>>>>> 62a9b00f7083e216acb789e8418dce4516cd29e3
                     <p>Upload doctor <br /> picture</p>
                 </div>
 
                 <div className='flex flex-col lg:flex-row items-start gap-10 text-gray-600'>
 
                     <div className='w-full lg:flex-1 flex flex-col gap-4'>
+<<<<<<< HEAD
 
+=======
+>>>>>>> 62a9b00f7083e216acb789e8418dce4516cd29e3
                         <div className='flex-1 flex flex-col gap-1'>
                             <p>Your name</p>
                             <input onChange={e => setName(e.target.value)} value={name} className='border rounded px-3 py-2' type="text" placeholder='Name' required />
@@ -100,7 +125,10 @@ const AddDoctor = () => {
                             <input onChange={e => setEmail(e.target.value)} value={email} className='border rounded px-3 py-2' type="email" placeholder='Email' required />
                         </div>
 
+<<<<<<< HEAD
 
+=======
+>>>>>>> 62a9b00f7083e216acb789e8418dce4516cd29e3
                         <div className='flex-1 flex flex-col gap-1'>
                             <p>Set Password</p>
                             <input onChange={e => setPassword(e.target.value)} value={password} className='border rounded px-3 py-2' type="password" placeholder='Password' required />
@@ -108,7 +136,11 @@ const AddDoctor = () => {
 
                         <div className='flex-1 flex flex-col gap-1'>
                             <p>Experience</p>
+<<<<<<< HEAD
                             <select onChange={e => setExperience(e.target.value)} value={experience} className='border rounded px-2 py-2' >
+=======
+                            <select onChange={e => setExperience(e.target.value)} value={experience} className='border rounded px-2 py-2'>
+>>>>>>> 62a9b00f7083e216acb789e8418dce4516cd29e3
                                 <option value="1 Year">1 Year</option>
                                 <option value="2 Year">2 Years</option>
                                 <option value="3 Year">3 Years</option>
@@ -125,11 +157,17 @@ const AddDoctor = () => {
                             <p>Fees</p>
                             <input onChange={e => setFees(e.target.value)} value={fees} className='border rounded px-3 py-2' type="number" placeholder='Doctor fees' required />
                         </div>
+<<<<<<< HEAD
 
                     </div>
 
                     <div className='w-full lg:flex-1 flex flex-col gap-4'>
 
+=======
+                    </div>
+
+                    <div className='w-full lg:flex-1 flex flex-col gap-4'>
+>>>>>>> 62a9b00f7083e216acb789e8418dce4516cd29e3
                         <div className='flex-1 flex flex-col gap-1'>
                             <p>Speciality</p>
                             <select onChange={e => setSpeciality(e.target.value)} value={speciality} className='border rounded px-2 py-2'>
@@ -142,7 +180,10 @@ const AddDoctor = () => {
                             </select>
                         </div>
 
+<<<<<<< HEAD
 
+=======
+>>>>>>> 62a9b00f7083e216acb789e8418dce4516cd29e3
                         <div className='flex-1 flex flex-col gap-1'>
                             <p>Degree</p>
                             <input onChange={e => setDegree(e.target.value)} value={degree} className='border rounded px-3 py-2' type="text" placeholder='Degree' required />
@@ -153,13 +194,18 @@ const AddDoctor = () => {
                             <input onChange={e => setAddress1(e.target.value)} value={address1} className='border rounded px-3 py-2' type="text" placeholder='Address 1' required />
                             <input onChange={e => setAddress2(e.target.value)} value={address2} className='border rounded px-3 py-2' type="text" placeholder='Address 2' required />
                         </div>
+<<<<<<< HEAD
 
                     </div>
 
+=======
+                    </div>
+>>>>>>> 62a9b00f7083e216acb789e8418dce4516cd29e3
                 </div>
 
                 <div>
                     <p className='mt-4 mb-2'>About Doctor</p>
+<<<<<<< HEAD
                     <textarea onChange={e => setAbout(e.target.value)} value={about} className='w-full px-4 pt-2 border rounded' rows={5} placeholder='write about doctor'></textarea>
                 </div>
 
@@ -168,8 +214,21 @@ const AddDoctor = () => {
             </div>
 
 
+=======
+                    <textarea onChange={e => setAbout(e.target.value)} value={about} className='w-full px-4 pt-2 border rounded' rows={5} placeholder='Write about doctor'></textarea>
+                </div>
+
+                <button type='submit' className='bg-[#5F6FFF] hover:bg-[#4a57ff] px-10 py-3 mt-4 text-white rounded-full transition-all'>
+                    Add doctor
+                </button>
+            </div>
+>>>>>>> 62a9b00f7083e216acb789e8418dce4516cd29e3
         </form>
     )
 }
 
+<<<<<<< HEAD
 export default AddDoctor
+=======
+export default AddDoctor
+>>>>>>> 62a9b00f7083e216acb789e8418dce4516cd29e3
