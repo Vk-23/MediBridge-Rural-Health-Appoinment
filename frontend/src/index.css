@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 @import url('https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&display=swap');
 
 @import 'tailwindcss';
@@ -6,7 +5,9 @@
 * {
     font-family: Outfit;
 }
-
+.scrollbar-hide::-webkit-scrollbar {
+  display: none; /* Chrome, Safari */
+}
 /* .active hr {
     @apply block
 }
@@ -20,13 +21,3 @@
 ::-webkit-scrollbar {
     @apply hidden
 } */
-=======
- @import "tailwindcss";
-
- :root {
-  --primary-color: #808080;
-}
-
-
-
->>>>>>> 62a9b00f7083e216acb789e8418dce4516cd29e3

@@ -22,7 +22,6 @@ const Navbar = () => {
   return (
     <div className='flex justify-between items-center px-4 sm:px-10 py-3 border-b bg-white'>
       <div className='flex items-center gap-2 text-xs'>
-<<<<<<< HEAD
               <div className='flex flex-row items-center gap-2 ' >
                   <img onClick={() => navigate('/')} className='cursor-pointer w-[44px] h-[44px]' src={assets.healthcare} alt="" />
                   <p className="text-3xl font-semibold text-[#1B5E3A]">MediBridge-RHA</p>
@@ -30,25 +29,8 @@ const Navbar = () => {
         <p className='border px-2.5 py-0.5 rounded-full border-gray-500 text-gray-600'>{aToken ? 'Admin' : 'Doctor'}</p>
       </div>
       <button onClick={() => logout()} className='bg-[#2E7D5C] text-white text-sm px-10 py-2 rounded-full'>Logout</button>
-=======
-        <div className='flex flex-row items-center gap-2'>
-          <img onClick={() => navigate('/')} className='cursor-pointer w-[44px] h-[44px]' src={assets.healthcare} alt="" />
-          <p className="text-3xl font-semibold text-[#1B5E3A]">Arogya</p>
-        </div>
-        <p className='border px-2.5 py-0.5 rounded-full border-gray-500 text-gray-600'>
-          {aToken ? 'Admin' : 'Doctor'}
-        </p>
-      </div>
-      <button onClick={() => logout()} className='bg-[#5F6FFF] text-white text-sm px-10 py-2 rounded-full hover:bg-[#4a57ff] transition-all'>
-        Logout
-      </button>
->>>>>>> 62a9b00f7083e216acb789e8418dce4516cd29e3
     </div>
   )
 }
 
-<<<<<<< HEAD
 export default Navbar
-=======
-export default Navbar
->>>>>>> 62a9b00f7083e216acb789e8418dce4516cd29e3

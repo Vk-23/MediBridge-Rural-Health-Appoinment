@@ -1,10 +1,5 @@
 @import url('https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&display=swap');
-<<<<<<< HEAD
 @import 'tailwindcss';
-=======
-@import "tailwindcss";
-
->>>>>>> 62a9b00f7083e216acb789e8418dce4516cd29e3
 
 *{
     font-family: Outfit;

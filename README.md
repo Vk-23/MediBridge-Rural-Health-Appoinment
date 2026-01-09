@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 # MediBridge-Rural Health Appoinment- Healthcare Platform
 
 
@@ -45,6 +44,3 @@ Create a `.env` file in the backend and frontend directories with required envir
 
 ## 🎉 Acknowledgments
 Thanks to the entire team **XYZ** for their hard work and dedication in making MediBridge-RHA a reality! 🚀
-=======
-Healthcare
->>>>>>> 62a9b00f7083e216acb789e8418dce4516cd29e3

@@ -39,8 +39,4 @@ const AppContextProvider = (props) => {
 
 }
 
-<<<<<<< HEAD
 export default AppContextProvider
-=======
-export default AppContextProvider
->>>>>>> 62a9b00f7083e216acb789e8418dce4516cd29e3

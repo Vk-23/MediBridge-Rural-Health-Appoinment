@@ -116,13 +116,8 @@ const MyProfile = () => {
             <div className='mt-10'>
 
                 {isEdit
-<<<<<<< HEAD
                     ? <button onClick={updateUserProfileData} className='border border-primary px-8 py-2 rounded-full hover:bg-[#2E7D5C] hover:text-white transition-all'>Save information</button>
                     : <button onClick={() => setIsEdit(true)} className='border border-primary px-8 py-2 rounded-full hover:bg-[#2E7D5C] hover:text-white transition-all'>Edit</button>
-=======
-                    ? <button onClick={updateUserProfileData} className='border border-primary px-8 py-2 rounded-full hover:bg-primary hover:text-white transition-all'>Save information</button>
-                    : <button onClick={() => setIsEdit(true)} className='border border-primary px-8 py-2 rounded-full hover:bg-primary hover:text-white transition-all'>Edit</button>
->>>>>>> 62a9b00f7083e216acb789e8418dce4516cd29e3
                 }
 
             </div>

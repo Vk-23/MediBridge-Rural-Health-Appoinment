@@ -48,11 +48,7 @@ const AssignTablet = ({ patientName }) => {
         ))}
         <button
           onClick={handleAddTablet}
-<<<<<<< HEAD
           className="px-4 py-2 bg-[#2E7D5C] text-white rounded hover:bg-green-600 mb-2"
-=======
-          className="px-4 py-2 bg-primary text-white rounded hover:bg-green-600 mb-2"
->>>>>>> 62a9b00f7083e216acb789e8418dce4516cd29e3
         >
           + Add Another Tablet
         </button>
@@ -83,8 +79,4 @@ const AssignTablet = ({ patientName }) => {
   );
 };
 
-<<<<<<< HEAD
 export default AssignTablet;
-=======
-export default AssignTablet;
->>>>>>> 62a9b00f7083e216acb789e8418dce4516cd29e3
